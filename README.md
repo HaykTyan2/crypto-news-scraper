@@ -33,7 +33,7 @@ All scraping is done using a real browser session via Playwright.
 ---------------------------------------------------------------------------------------------------------------
 
 ## Project structure
-
+```
 crypto-news-scraper/
 ├── src/
 │ ├── browser.py      # Browser lifecycle and page navigation
@@ -45,7 +45,7 @@ crypto-news-scraper/
 ├── requirements.txt
 ├── .gitignore
 ├── README.md
-
+```
 ---------------------------------------------------------------------------------------------------------------
 
 ## File explanations
